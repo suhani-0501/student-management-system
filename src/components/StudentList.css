@@ -1,0 +1,251 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #EAF2FA;
+  color: #263445;
+}
+
+.student-list-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 0 24px 30px;
+}
+
+/* Main heading */
+.student-list-page h1 {
+  width: calc(100% + 48px);
+  margin: 0 0 22px -24px;
+  padding: 18px 20px;
+  background: #183B5B;
+  color: white;
+  border-bottom: 4px solid #D5A642;
+  text-align: center;
+  font-size: clamp(22px, 2.2vw, 30px);
+  font-weight: 650;
+}
+
+/* Search area */
+.student-search {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+  margin: 0 0 18px;
+}
+
+.student-search input {
+  max-width: 260px;
+  padding: 10px 12px;
+  border: 1px solid #AABBCB;
+  border-radius: 5px;
+  outline: none;
+  font-size: 14px;
+}
+
+.student-search input:focus {
+  border-color: #183B5B;
+  box-shadow: 0 0 0 2px rgba(24, 59, 91, 0.12);
+}
+
+.student-search button {
+  margin-left: 7px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background: #183B5B;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.student-search button:hover {
+  background: #28577F;
+}
+
+/* Table wrapper */
+.student-table-container {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 7px;
+  box-shadow: 0 3px 12px rgba(24, 59, 91, 0.10);
+}
+
+/* Table fills the available width */
+.student-table {
+  width: 100%;
+  min-width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+  background: white;
+  font-size: clamp(11px, 1vw, 14px);
+}
+
+.student-table th {
+  padding: 14px 10px;
+  background: #183B5B;
+  color: white;
+  text-align: left;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.student-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #E1E8EF;
+  overflow-wrap: anywhere;
+  vertical-align: middle;
+}
+
+.student-table tbody tr:nth-child(even) {
+  background: #F2F7FC;
+}
+
+.student-table tbody tr:hover {
+  background: #E5EFF9;
+}
+
+/* Action buttons */
+.student-actions {
+  white-space: nowrap;
+}
+
+.student-actions button {
+  padding: 8px 12px;
+  margin: 2px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.update-btn {
+  background: #183B5B;
+}
+
+.update-btn:hover {
+  background: #2D6088;
+}
+
+.delete-btn {
+  background: #C74747;
+}
+
+.delete-btn:hover {
+  background: #A83232;
+}
+
+/* Add Student button */
+.add-student-btn {
+  display: block;
+  margin: 22px 0 0 auto;
+  padding: 11px 22px;
+  background: #D5A642;
+  color: #183B5B;
+  border: 2px solid #D5A642;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.add-student-btn:hover {
+  background: #183B5B;
+  border-color: #183B5B;
+  color: white;
+}
+
+/* Empty/search message */
+.student-message {
+  width: 100%;
+  margin: 25px 0;
+  padding: 45px 20px;
+  background: white;
+  color: #718096;
+  border-radius: 7px;
+  text-align: center;
+  font-size: clamp(15px, 1.5vw, 19px);
+  font-weight: 500;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .student-list-page {
+    padding: 0 14px 24px;
+  }
+
+  .student-list-page h1 {
+    width: calc(100% + 28px);
+    margin-left: -14px;
+    font-size: 23px;
+  }
+
+  .student-table th,
+  .student-table td {
+    padding: 9px 7px;
+  }
+
+  .student-actions button {
+    padding: 7px 9px;
+    font-size: 11px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .student-list-page {
+    padding: 0 8px 20px;
+  }
+
+  .student-list-page h1 {
+    width: calc(100% + 16px);
+    margin-left: -8px;
+    padding: 16px 8px;
+    font-size: 20px;
+  }
+
+  .student-search input {
+    width: 55%;
+    font-size: 12px;
+  }
+
+  .student-search button {
+    padding: 9px 10px;
+    font-size: 12px;
+  }
+
+  .student-table {
+    min-width: 850px;
+    font-size: 11px;
+  }
+
+  .student-table th,
+  .student-table td {
+    padding: 8px 6px;
+  }
+
+  .student-actions button {
+    padding: 6px 8px;
+    font-size: 10px;
+  }
+
+  .add-student-btn {
+    padding: 10px 16px;
+    font-size: 12px;
+  }
+}
